@@ -1,0 +1,254 @@
+body{
+  background-color:green;
+}
+*{
+margin: 0px;
+padding: 0px;
+}
+div.a{
+height: 200px;
+width: 700px;
+background-color: green;
+border: 5px solid white;
+border-radius: 20px;
+padding: 40px;
+margin: 0 auto;
+text-align: justify;
+}
+img{
+  width: 300px;
+  height: 280px;
+  margin:-270px 410px 250px;
+  text-align: justify;
+}
+h1{font-size: 50px;
+  text-align:justify;
+  color:lightgreen;
+}
+h2{font-size: 40px;
+  color:lightgreen;
+  text-align: center;
+}
+h3.sindh{
+  font-size: 40px;
+  margin:-20px 35px;
+
+}
+img.b{
+  border-radius: 100px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:50px 40px ;
+
+}
+h3.ok{
+  font-size: 20px;
+  margin:-40px 10px;
+
+
+}
+
+div.b{
+  background-color: aqua;
+  min-height: 300px;
+  max-height: 300px;
+  min-width: 190px;
+  max-width: 190px;
+  margin: 10px 380px;
+  padding: 40px;
+  overflow: hidden;
+  border-radius:100px ;
+border: 3px solid white;
+}
+div.c{ 
+  min-height: 300px;
+  max-height: 300px;
+  min-width: 190px;
+  max-width: 190px;
+  background-color:aqua;
+  overflow: hidden;
+  border-radius: 100px;
+  padding: 40px;
+  margin:-390px 700px;
+  border: 3px solid white;
+
+}
+.punjab{font-size: 40px;
+  margin: -25px 20px;
+}
+img.c{
+   border-radius: 120px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:50px 40px;
+
+}
+h4.c{
+ font-size: 20px;
+margin:-50px 30px;
+padding: -40px; 
+}
+div.d{min-height: 300px;
+  max-height: 300px;
+  min-width: 190px;
+  max-width: 190px;
+  background-color:aqua;
+  overflow: hidden;
+  border-radius: 100px;
+  margin:410px 370px;
+  padding: 40px;
+  border: 3px solid white;
+}
+img.d{
+   border-radius: 100px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:20px 30px;
+}
+h3.d{font-size: 40px;
+margin:-10px -15px;
+}
+h3.baloch{font-size: 20px;
+margin:-10px 15px;
+}
+div.e{min-height: 300px;
+  max-height: 300px;
+  min-width: 190px;
+  max-width: 190px;
+  background-color:aqua;
+  overflow: hidden;
+  border-radius: 100px;
+  margin:-790px 700px;
+  padding: 40px;
+  border: 3px solid white;
+}
+h3.e{font-size: 40px;
+margin:-10px -15px;
+}
+img.e{ border-radius: 100px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:10px 20px;
+}
+h3.kpk{font-size: 20px;
+margin:-10px 15px;
+}
+div.f{min-height: 200px;
+  max-height: 200px;
+  min-width: 250px;
+  max-width: 250px;
+  background-color:aqua;
+  overflow: hidden;
+  border-radius: 100px;
+  margin:790px 500px;
+  padding: 40px;
+  border: 3px solid white;
+}
+h3.f{font-size: 40px;
+margin:-10px -15px;
+}
+img.f{ border-radius: 100px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:10px 50px;  
+}
+h3.hockey{
+
+}
+div.g{min-height: 200px;
+  max-height: 200px;
+  min-width: 250px;
+  max-width: 250px;
+  background-color:aqua;
+  overflow: hidden;
+  border-radius: 100px;
+  margin:-780px 500px;
+  padding: 40px;
+  border: 3px solid white;
+}
+h3.g{font-size: 40px;
+margin:-10px -15px;
+}
+img.g{border-radius: 100px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:10px 50px;
+}
+h3.chukar{margin:-10px 20px;
+
+}
+div.h{min-height: 200px;
+  max-height: 200px;
+  min-width: 250px;
+  max-width: 250px;
+  background-color:aqua;
+  overflow: hidden;
+  border-radius: 100px;
+  margin:800px 500px;
+  padding: 40px;
+  border: 3px solid white;
+}
+h3.h{font-size: 40px;
+margin:-40px 25px;
+text-align: center;
+}
+img.h{border-radius: 100px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:40px 70px;
+}
+h3.markhor{font-size: 20px;
+  margin: -40px 30px;
+
+}
+div.i{min-height: 200px;
+  max-height: 200px;
+  min-width: 250px;
+  max-width: 250px;
+  background-color:aqua;
+  overflow: hidden;
+  border-radius: 100px;
+  margin:-780px 500px;
+  padding: 40px;
+  border: 3px solid white;
+}
+h3.i{font-size: 40px;
+margin:-10px -15px;
+}
+img.i{border-radius: 100px;
+  min-width: 100px;
+  max-width: 100px;
+  min-height: 100px;
+  max-height: 100px;
+  margin:10px 50px;
+}
+h3.flower{
+
+}
+div.hello{
+  width: 100px;
+  height: 100px;
+  margin: 780px 550px;
+  }
+  div.name{
+    font-size: 20px;
+    width:500px;
+    height: 50px;
+    color: white;
+    background-color:green;
+    margin:-650px 500px;
+  }
